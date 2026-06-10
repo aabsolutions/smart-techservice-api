@@ -5,7 +5,7 @@ export type CatalogDocument = Catalog & Document;
 
 @Schema({ timestamps: true })
 export class Catalog {
-  @Prop({ required: true, enum: ['BRAND', 'EQUIPMENT_TYPE'] })
+  @Prop({ required: true, enum: ['BRAND', 'EQUIPMENT_TYPE', 'PART_CATEGORY'] })
   category: string;
 
   @Prop({ required: true })

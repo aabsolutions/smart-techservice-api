@@ -14,6 +14,8 @@ import { RolesGuard } from './common/guards/roles.guard';
 import { TicketsModule } from './tickets/tickets.module';
 import { CatalogsModule } from './catalogs/catalogs.module';
 import { UploadModule } from './upload/upload.module';
+import { PartsModule } from './parts/parts.module';
+import { SuppliersModule } from './suppliers/suppliers.module';
 
 @Module({
   imports: [
@@ -37,6 +39,8 @@ import { UploadModule } from './upload/upload.module';
     TicketsModule,
     CatalogsModule,
     UploadModule,
+    PartsModule,
+    SuppliersModule,
   ],
   providers: [
     {
